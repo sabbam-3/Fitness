@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Fitness.Api/Fitness.Api.csproj" />
+  <Project Path="Fitness.Mobile/Fitness.Mobile.csproj" Id="1c93b506-21c9-4198-9cf6-d25c73a2fa23" />
+  <Project Path="Fitness.Shared/Fitness.Shared.csproj" Id="cb438a7b-dbbc-4c7b-8931-12ceb052350f" />
+</Solution>
